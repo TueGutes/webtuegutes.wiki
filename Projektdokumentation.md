@@ -1,4 +1,4 @@
-[1. Inhaltsverzeichnis](#1. Inhaltsverzeichnis)
+[1. Inhaltsverzeichnis](#1.Inhaltsverzeichnis)
 2. Projektübersicht	
 2.1. Was ist TueGutes?	
    2. Motivation und Ziele	
@@ -63,5 +63,5 @@
 7. Fazit und Ausblick 
 
 ***
-1. Inhaltsverzeichnis
+## 1. Inhaltsverzeichnis
 
