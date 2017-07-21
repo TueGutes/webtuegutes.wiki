@@ -2,9 +2,9 @@
 
 - [1. Inhaltsverzeichnis](#1-inhaltsverzeichnis)
 - [2. Projektübersicht](#2-projektübersicht)
-   - [2.1. Was ist TueGutes?](#2.1-was-ist-tuegutes?)	
-   - [2.2. Motivation und Ziele](#2.2-motivation-und-ziele)	
-   - [2.3. Benutzergruppen](#2.3-benutzergruppen)	
+   - [2.1. Was ist TueGutes?](#21-was-ist-tuegutes?)	
+   - [2.2. Motivation und Ziele](#22-motivation-und-ziele)	
+   - [2.3. Benutzergruppen](#23-benutzergruppen)	
 - [3. Überblick über die Funktionalitäten](#3-überblick-über-die-funktionalitäten)
    - [3.1. Allgemeiner Ablauf](#3.1-allgemeiner-ablauf)
    - [3.2. Registrierung & Login](#3.2-registrierung-&-login)
