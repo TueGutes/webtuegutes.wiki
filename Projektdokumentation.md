@@ -19,7 +19,7 @@
       - [3.4.1. Eine gute Tat erstellen](#341-eine-gute-tat-erstellen)
       - [3.4.2. Bewerbung auf eine gute Tat](#342-bewerbung-auf-eine-gute-tat)
       - [3.4.3. Einen Kommentar zu einer guten Tat hinzufügen](#343-einen-kommentar-zu-einer-guten-tat-hinzufügen)
-      - [3.4.4. Gute Tat schließen](#344-gute-tat-abschließen)
+      - [3.4.4. Gute Tat schließen](#344-gute-tat-schließen)
    - [3.5. Allgemeine Funktionen](#35-allgemeine-funktionen)
       - [3.5.1. Suchfunktion](#351-suchfunktion)
       - [3.5.2. Kontaktformular](#352-kontaktformular)
