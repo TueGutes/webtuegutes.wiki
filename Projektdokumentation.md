@@ -5,7 +5,7 @@
    - [2.1. Was ist TueGutes?](#21-was-ist-tuegutes)	
    - [2.2. Motivation und Ziele](#22-motivation-und-ziele)	
    - [2.3. Benutzergruppen](#23-benutzergruppen)	
-- [3. Überblick über die Funktionalitäten](#3-überblick-über-die-funktionalitäten)
+- [3. Überblick über die Funktionalitäten](#3-%C3%9Cberblick-%C3%BCber-die-funktionalit%C3%A4ten)
    - [3.1. Allgemeiner Ablauf](#31-allgemeiner-ablauf)
    - [3.2. Registrierung & Login](#32-registrierung-&-login)
       - [3.2.1. Registrierung ohne einen Facebook-Account](#321-registrierung-ohne-einen-facebook-account)
