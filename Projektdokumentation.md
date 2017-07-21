@@ -56,7 +56,7 @@
       - [6.2.3. Auslösen von Builds](#623-auslösen-von-builds)
    - [6.3. Git-Nutzung](#63-git-nutzung)
       - [6.3.1. Git Hooks](#631-git-hooks)
-   - [6.4. Übergreifende Recherchearbeit](#64-übergreifende-recherchearbeit)
+   - [6.4. Übergreifende Recherchearbeit](#64-%C3%9Cbergreifende-recherchearbeit)
    - [6.5. Selenium](#65-selenium)
    - [6.6. PHPDoc](#66-phpdoc)
    - [6.7. PHP Unit](#67-php-unit)
