@@ -15,54 +15,54 @@
       - [3.3.1. Sichtbarkeitseinstellungen](#3.3.1-sichtbarkeitseinstellungen)
       - [3.3.2. Profildaten bearbeiten](#3.3.2-profildaten-bearbeiten)
       - [3.3.3. Profil löschen](#3.3.3-profil-löschen)
-   4. Gute Taten	
-      1. Eine gute Tat erstellen	
-      2. Bewerbung auf eine gute Tat
-      3. Einen Kommentar zu einer guten Tat hinzufügen
-      4. Gute Tat schließen
-   5. Allgemeine Funktionen
-      1. Suchfunktion
-      2. Kontaktformular
-4. Umsetzung und Implementierung
-   1. ACCESS	
-   2. OpenStreetMap
-   3. Responsive Design
-   4. Autovervollständigung der Straßennamen
-   5. SocialMedia-Anbindung	
-5. Installationsanleitung	
-   1. Einleitung	   
-   2. Programmierrichtlinien	
-   3. Grundaufbau und Programmiersprachen	
-      1. Grundaufbau
-      2. Programmiersprachen
-   4. Prozessdokumentation: Einrichten von Redmine
-   5. Versionsverwaltung: Einrichten von Git
-   6. Datenbankmigration: Einrichten von Phinx
-   7. Konfiguration von Jenkins Jobs
-      1. Bedingungen
-      2. Beispiel Entwicklersystem
-      3. Hinzufügen von weiteren Buildschritten
-      4. Erstellen eines Jenkins Benutzers
-6. Qualitätssicherung
-   1. Redmine
-      1. Planung und Management
-      2. Issue-Tracking-System
-      3. Wiki und Forum
-      4. Repository
-      5. Berechtigungen
-   2. Jenkins
-      1. Motivation
-      2. Struktur des Repositories
-      3. Auslösen von Builds
-   3. Git-Nutzung
-      1. Git Hooks
-   4. Übergreifende Recherchearbeit
-   5. Selenium
-   6. PHPDoc
-   7. PHP Unit
-   8. Sicherheit
-   9. Datenbankmigration
-7. Fazit und Ausblick 
+   - [3.4. Gute Taten](#3.4-gute-taten)
+      - [3.4.1. Eine gute Tat erstellen](#3.4.1-eine-gute-tat-erstellen)
+      - [3.4.2. Bewerbung auf eine gute Tat](#3.4.2-bewerbung-auf-eine-gute-tat)
+      - [3.4.3. Einen Kommentar zu einer guten Tat hinzufügen](#3.4.3-einen-kommentar-zu-einer-guten-tat-hinzufügen)
+      - [3.4.4. Gute Tat schließen](#3.4.4-gute-tat-abschließen)
+   - [3.5. Allgemeine Funktionen](#3.5-allgemeine-funktionen)
+      - [3.5.1. Suchfunktion](#3.5.1-suchfunktion)
+      - [3.5.2. Kontaktformular](#3.5.2-kontaktformular)
+- [4. Umsetzung und Implementierung](#4-umsetzung-und-implementierung)
+   - [4.1. ACCESS](#4.1-access)	
+   - [4.2. OpenStreetMap](#4.2-openstreetmap)
+   - [4.3. Responsive Design](#4.3-responsive-design)
+   - [4.4. Autovervollständigung der Straßennamen](#4.4-autovervollständigung-der-straßennamen)
+   - [4.5. SocialMedia-Anbindung](#4.5socialmedia-anbindung)
+- [5. Installationsanleitung](#5.-installationsanleitung)	
+   - [5.1. Einleitung](#5.1-einleitung)	   
+   - [5.2. Programmierrichtlinien](#5.2-programmierrichtlinien)	
+   - [5.3. Grundaufbau und Programmiersprachen](#5.3-grundaufbau-und-programmierrichtlinien)	
+      - [5.3.1. Grundaufbau](#5.3.1-grundaufbau)
+      - [5.3.2. Programmiersprachen](#5.3.2-programmiersprachen)
+   - [5.4. Prozessdokumentation: Einrichten von Redmine](#5.4-prozessdokumentation:-einrichten-von-redmine)
+   - [5.5. Versionsverwaltung: Einrichten von Git](#5.5-versionsverwaltung:-einrichten-von-git)
+   - [5.6. Datenbankmigration: Einrichten von Phinx](#5.6-datenbankmigration:-einrichten-von-phinx)
+   - [5.7. Konfiguration von Jenkins Jobs](#5.7-konfiguration-von-jenkins-jobs)
+      - [5.7.1. Bedingungen](#5.7.1-bedingungen)
+      - [5.7.2. Beispiel Entwicklersystem](#5.7.2-beispiel-entwicklersystem)
+      - [5.7.3. Hinzufügen von weiteren Buildschritten](#5.7.3-hinzufügen-von-weiteren-buildschritten)
+      - [5.7.4. Erstellen eines Jenkins Benutzers](#5.7.4-erstellen-eines-jenkins-benutzers)
+- [6. Qualitätssicherung](#6-qualitätssicherung)
+   - [6.1. Redmine](#6.1-redmine)
+      - [6.1.1. Planung und Management](#6.1.1-planung-und-management)
+      - [6.1.2. Issue-Tracking-System](#6.1.2-issue-tracking-system)
+      - [6.1.3. Wiki und Forum](#6.1.3-wiki-und-forum)
+      - [6.1.4. Repository](#6.1.4-repository)
+      - [6.1.5. Berechtigungen](#6.1.5-berechtigungen)
+   - [6.2. Jenkins](#6.2-jenkins)
+      - [6.2.1. Motivation](#6.2.1-motivation)
+      - [6.2.2. Struktur des Repositories](#6.2.2-struktur-des-repositories)
+      - [6.2.3. Auslösen von Builds](#6.2.3-auslösen-von-builds)
+   - [6.3. Git-Nutzung](#6.3-git-nutzung)
+      - [6.3.1. Git Hooks](#6.3.1-git-hooks)
+   - [6.4. Übergreifende Recherchearbeit](#6.4-übergreifende-Recherchearbeit)
+   - [6.5. Selenium](#6.5-selenium)
+   - [6.6. PHPDoc](#6.6-phpdoc)
+   - [6.7. PHP Unit](#6.7-php-unit)
+   - [6.8. Sicherheit](#6.8-sicherheit)
+   - [6.9. Datenbankmigration](#6.9-datenbankmigration)
+- [7. Fazit und Ausblick](#7-fazit-und-ausblick) 
 
 ***
 
