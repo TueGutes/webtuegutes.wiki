@@ -1,6 +1,6 @@
-1. Inhaltsverzeichnis
+[1. Inhaltsverzeichnis](#1.Inhaltsverzeichnis)
 2. Projektübersicht	
-   1. Was ist TueGutes?	
+2.1. Was ist TueGutes?	
    2. Motivation und Ziele	
    3. Benutzergruppen	
 3. Überblick über die Funktionalitäten	
@@ -62,5 +62,6 @@
    9. Datenbankmigration
 7. Fazit und Ausblick 
 
-
+***
+1. Inhaltsverzeichnis
 
