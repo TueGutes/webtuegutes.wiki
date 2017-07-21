@@ -32,7 +32,7 @@
 - [5. Installationsanleitung](#5-installationsanleitung)	
    - [5.1. Einleitung](#51-einleitung)	   
    - [5.2. Programmierrichtlinien](#52-programmierrichtlinien)	
-   - [5.3. Grundaufbau und Programmiersprachen](#53-grundaufbau-und-programmierrichtlinien)	
+   - [5.3. Grundaufbau und Programmiersprachen](#53-grundaufbau-und-programmiersprachen)	
       - [5.3.1. Grundaufbau](#531-grundaufbau)
       - [5.3.2. Programmiersprachen](#532-programmiersprachen)
    - [5.4. Prozessdokumentation: Einrichten von Redmine](#54-prozessdokumentation-einrichten-von-redmine)
