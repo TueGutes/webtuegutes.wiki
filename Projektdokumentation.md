@@ -68,9 +68,27 @@
 
 
 ## 2. Projektübersicht
-### 2.1. Was ist TueGutes?	
+### 2.1. Was ist TueGutes?
+
+TueGutes ist ein Projekt der Hochschule Hannover. Die Idee hinter “TueGutes” ist einfach, den Menschen in deiner Umgebung mit guten Taten zu helfen, wie zum Beispiel im Haushalt zu helfen oder mal für jemanden den Einkauf zu erledigen. Denkbar wäre auch, Helfer für einen Umzug zu gewinnen oder jemanden zu finden, der Nachhilfe in einem bestimmten Thema geben kann. Dies soll durch unsere Website für jeden einfach und schnell möglich sein.
+	
 ### 2.2. Motivation und Ziele	
-### 2.3. Benutzergruppen	
+
+Stell dir vor...  
+du würdest dich heute entschließen, drei fremden Menschen etwas Gutes zu tun. 
+Sie sind dir dankbar und helfen jeder wiederum drei Menschen ohne eine Gegenleistung zu erwarten. 
+Es nimmt seinen Lauf und nach **nur 12 Tagen** wurde jedem Menschen in Hannover geholfen. 
+Damit nicht genug. Die Botschaft verbreitet sich auf der ganzen Welt und nach **nur 21 Tagen** wurde jedem Menschen auf der ganzen Erde etwas Gutes getan. 
+Ganz gleich welcher Religion er angehört und welche politische Meinung er vertritt.
+Basierend auf dieser Vision entstand das Projekt "Tue Gutes in Hannover". Unser Ziel ist es, eine Internetplattform zu erstellen, auf der “gute Taten” vermittelt werden können. Jeder soll einfach nach Unterstützung fragen können oder anderen Leuten helfen.
+
+### 2.3. Benutzergruppen
+
+Im Betrieb eines sozialen Netzwerkes wie "Tue Gutes in Hannover" fallen neben der Wartung und Pflege der eigentlichen Plattform viele weitere Aufgaben an, die vor allem mit der Betreuung der eigentlichen Benutzer zu tun haben. So müssen beispielsweise – wie in den späteren Kapiteln beschrieben – neben dem Verwalten der Benutzeraccounts zum Beispiel Rechte vergeben, Anfragen beantwortet und gute Taten freigeschaltet werden. Um diese Aufgaben zu koordinieren unterscheiden wir bei TueGutes drei Arten von Nutzern:
+- **Normale Nutzer:** Die eigentlichen Nutzer der Seite, die gute Taten erstellen, annehmen und ausführen.
+- **Moderatoren:** Nutzer, die sich schon durch viele gute Taten verdient gemacht haben. Moderatoren wird zum Beispiel die Aufgabe anvertraut, gute Taten freizugeben.
+- **Administratoren:** Administratoren haben alle Rechte, die auch Moderatoren haben. Vor allem sind sie aber dafür zuständig, Rechte an andere Nutzer zu vergeben und Einstellungen an der Webplattform selbst vorzunehmen.
+
 ## 3. Überblick über die Funktionalitäten
 ### 3.1. Allgemeiner Ablauf
 ### 3.2. Registrierung & Login
