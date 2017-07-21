@@ -1,18 +1,20 @@
-[1. Inhaltsverzeichnis](#1-inhaltsverzeichnis)
-2. Projektübersicht	
-2.1. Was ist TueGutes?	
-   2. Motivation und Ziele	
-   3. Benutzergruppen	
-3. Überblick über die Funktionalitäten	
-   1. Allgemeiner Ablauf	
-   2. Registrierung & Login	
-      1. Registrierung ohne einen Facebook-Account	
-      2. Registrierung über einen Facebook-Account	
-      3. Passwort vergessen	
-   3. Das Nutzerprofil	
-      1. Sichtbarkeitseinstellungen	
-      2. Profildaten bearbeiten	
-      3. Profil löschen	
+## 1. Inhaltsverzeichnis
+
+- [1. Inhaltsverzeichnis](#1-inhaltsverzeichnis)
+- [2. Projektübersicht](#2-projektübersicht)
+   - [2.1. Was ist TueGutes?](#2.1-was-ist-tuegutes?)	
+   - [2.2. Motivation und Ziele](#2.2-motivation-und-ziele)	
+   - [2.3. Benutzergruppen](#2.3-benutzergruppen)	
+- [3. Überblick über die Funktionalitäten](#3-überblick-über-die-funktionalitäten)
+   - [3.1. Allgemeiner Ablauf](#3.1-allgemeiner-ablauf)
+   - [3.2. Registrierung & Login](#3.2-registrierung-&-login)
+      - [3.2.1. Registrierung ohne einen Facebook-Account](#3.2.1-registrierung-ohne-einen-facebook-account)
+      - [3.2.2. Registrierung über einen Facebook-Account](#3.2.2-registrierung-über-einen-facebook-account)
+      - [3.2.3. Passwort vergessen](#3.3.3-passwort-vergessen)
+   - [3.3. Das Nutzerprofil](#3.3-das-nutzerprofil)
+      - [3.3.1. Sichtbarkeitseinstellungen](#3.3.1-sichtbarkeitseinstellungen)
+      - [3.3.2. Profildaten bearbeiten](#3.3.2-profildaten-bearbeiten)
+      - [3.3.3. Profil löschen](#3.3.3-profil-löschen)
    4. Gute Taten	
       1. Eine gute Tat erstellen	
       2. Bewerbung auf eine gute Tat
@@ -63,5 +65,5 @@
 7. Fazit und Ausblick 
 
 ***
-## 1. Inhaltsverzeichnis
+
 
