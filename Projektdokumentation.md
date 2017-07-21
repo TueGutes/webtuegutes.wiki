@@ -67,3 +67,66 @@
 ***
 
 
+## 2. Projektübersicht
+### 2.1. Was ist TueGutes?	
+### 2.2. Motivation und Ziele	
+### 2.3. Benutzergruppen	
+## 3. Überblick über die Funktionalitäten
+### 3.1. Allgemeiner Ablauf
+### 3.2. Registrierung & Login
+#### 3.2.1. Registrierung ohne einen Facebook-Account
+#### 3.2.2. Registrierung über einen Facebook-Account
+#### 3.2.3. Passwort vergessen
+### 3.3. Das Nutzerprofil
+#### 3.3.1. Sichtbarkeitseinstellungen
+#### 3.3.2. Profildaten bearbeiten
+#### 3.3.3. Profil löschen
+### 3.4. Gute Taten
+#### 3.4.1. Eine gute Tat erstellen
+#### 3.4.2. Bewerbung auf eine gute Tat
+#### 3.4.3. Einen Kommentar zu einer guten Tat hinzufügen
+#### 3.4.4. Gute Tat schließen
+### 3.5. Allgemeine Funktionen
+#### 3.5.1. Suchfunktion
+#### 3.5.2. Kontaktformular
+## 4. Umsetzung und Implementierung
+### 4.1. ACCESS	
+### 4.2. OpenStreetMap
+### 4.3. Responsive Design
+### 4.4. Autovervollständigung der Straßennamen
+### 4.5. SocialMedia-Anbindung
+## 5. Installationsanleitung	
+### 5.1. Einleitung	
+### 5.2. Programmierrichtlinien	
+### 5.3. Grundaufbau und Programmiersprachen	
+#### 5.3.1. Grundaufbau
+#### 5.3.2. Programmiersprachen
+### 5.4. Prozessdokumentation: Einrichten von Redmine
+### 5.5. Versionsverwaltung: Einrichten von Git
+### 5.6. Datenbankmigration: Einrichten von Phinx
+### 5.7. Konfiguration von Jenkins Jobs
+#### 5.7.1. Bedingungen
+#### 5.7.2. Beispiel Entwicklersystem
+#### 5.7.3. Hinzufügen von weiteren Buildschritten
+#### 5.7.4. Erstellen eines Jenkins Benutzers
+## 6. Qualitätssicherung
+### 6.1. Redmine
+#### 6.1.1. Planung und Management
+#### 6.1.2. Issue-Tracking-System
+#### 6.1.3. Wiki und Forum
+#### 6.1.4. Repository
+#### 6.1.5. Berechtigungen
+### 6.2. Jenkins
+#### 6.2.1. Motivation
+#### 6.2.2. Struktur des Repositories
+#### 6.2.3. Auslösen von Builds
+### 6.3. Git-Nutzung
+#### 6.3.1. Git Hooks
+### 6.4. Übergreifende Recherchearbeit
+### 6.5. Selenium
+### 6.6. PHPDoc
+### 6.7. PHP Unit
+### 6.8. Sicherheit
+### 6.9. Datenbankmigration
+## 7. Fazit und Ausblick
+
