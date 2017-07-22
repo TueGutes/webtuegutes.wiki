@@ -94,6 +94,7 @@ Im Betrieb eines sozialen Netzwerkes wie "Tue Gutes in Hannover" fallen neben de
 ### 3.1. Allgemeiner Ablauf
 
 ![Allgemeiner Ablauf](http://img30.pixroute.com/i/01696/0qtzphh5qo88_t.jpg)
+<img src="http://img30.pixroute.com/i/01696/0qtzphh5qo88_t.jpg" width="400">
 
 ### 3.2. Registrierung & Login
 #### 3.2.1. Registrierung ohne einen Facebook-Account
