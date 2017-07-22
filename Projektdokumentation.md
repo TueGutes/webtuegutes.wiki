@@ -90,7 +90,11 @@ Im Betrieb eines sozialen Netzwerkes wie "Tue Gutes in Hannover" fallen neben de
 - **Administratoren:** Administratoren haben alle Rechte, die auch Moderatoren haben. Vor allem sind sie aber dafür zuständig, Rechte an andere Nutzer zu vergeben und Einstellungen an der Webplattform selbst vorzunehmen.
 
 ## 3. Überblick über die Funktionalitäten
+
 ### 3.1. Allgemeiner Ablauf
+
+![Allgemeiner Ablauf](http://www.pixroute.com/0qtzphh5qo88/3.1_Allgemeiner_Ablauf.png.html)
+
 ### 3.2. Registrierung & Login
 #### 3.2.1. Registrierung ohne einen Facebook-Account
 #### 3.2.2. Registrierung über einen Facebook-Account
